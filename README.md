@@ -10,20 +10,20 @@ réchauffement.
 
 Équation de la chaleur en 1D (z = profondeur), avec la fonte de la glace :
 
-$$
+```math
 \rho C_p \frac{\partial T}{\partial t}
 = \frac{\partial}{\partial z}\left( k \frac{\partial T}{\partial z} \right)
 - L_{vol} \frac{\partial \theta}{\partial t},
 \qquad L_{vol} = \phi \, \rho_w \, L_f
-$$
+```
 
 avec $\theta$ la fraction de glace fondue et $\phi$ la porosité.
 Avec l'enthalpie $H = \rho C_p T + L_{vol} \theta$, on obtient :
 
-$$
+```math
 \frac{\partial H}{\partial t}
 = \frac{\partial}{\partial z}\left( k \frac{\partial T}{\partial z} \right)
-$$
+```
 
 - On calcule $H$ avec un schéma explicite (différences finies), puis $T$ à
   partir de $H$. La glace fond exactement à 0 °C.
